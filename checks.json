@@ -1,0 +1,4 @@
+[
+  {"name": "tests", "env": "core", "cmd": "-m pytest -q -n 3 tests"},
+  {"name": "experiments", "env": "core", "cmd": "src/report.py"}
+]

@@ -1,0 +1,74 @@
+{
+  "threshold_Nm": {
+    "mo": [
+      0.33,
+      0.12
+    ],
+    "kf": [
+      0.158,
+      0.083
+    ]
+  },
+  "false_alarm_samples_in_heldout_runs": {
+    "mo": 0,
+    "kf": 0
+  },
+  "step_estimate_rmse_Nm": {
+    "mo": [
+      0.1066,
+      0.0486
+    ],
+    "kf": [
+      0.095,
+      0.0471
+    ]
+  },
+  "step_detection_ms": {
+    "mo": 5.0,
+    "kf": 7.0
+  },
+  "hold_error_mrad": {
+    "pd_only": {
+      "peak": [
+        0.73,
+        151.66
+      ],
+      "final": [
+        0.28,
+        151.1
+      ]
+    },
+    "with_compensation": {
+      "peak": [
+        0.72,
+        10.89
+      ],
+      "final": [
+        0.09,
+        0.32
+      ]
+    }
+  },
+  "contact": {
+    "touch_time_s": 0.702,
+    "peak_true_torque_Nm": [
+      17.02,
+      4.1
+    ],
+    "mo_detection_ms": 4.0,
+    "kf_detection_ms": 4.0
+  },
+  "margins": {
+    "pd_only": {
+      "crossover_rad_s": 20.748159832300278,
+      "phase_margin_deg": 71.83827245829269,
+      "delay_margin_ms": 60.430148672272026
+    },
+    "with_compensation": {
+      "crossover_rad_s": 21.540147170783168,
+      "phase_margin_deg": 71.7286887995223,
+      "delay_margin_ms": 58.11946305492795
+    }
+  },
+  "plant": "mujoco"
+}
